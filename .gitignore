@@ -1,0 +1,18 @@
+# Node modules
+**/node_modules
+
+# Logs
+*.log
+
+# Environment files
+.env
+
+# Build folders
+dist
+build
+
+# Docker volumes
+postgres_data
+
+# OS files
+.DS_Store
